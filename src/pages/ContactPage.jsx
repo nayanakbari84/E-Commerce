@@ -51,7 +51,7 @@ export default function ContactPage() {
 
       <section className="section-sm">
         <div className="container">
-          <div className="two-col-layout" style={{ gridTemplateColumns: '1.15fr 0.85fr' }}>
+          <div className="two-col-layout two-col-layout-wide">
             {/* Contact Form */}
             <div className="surface-card" style={{ padding: '32px' }}>
               <h2 className="font-display" style={{ fontSize: '1.8rem', textTransform: 'uppercase', marginBottom: '20px' }}>

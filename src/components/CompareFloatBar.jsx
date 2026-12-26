@@ -14,13 +14,13 @@ export default function CompareFloatBar() {
 
   return (
     <div className="compare-float-bar no-print" role="region" aria-label="Comparison bar">
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+      <div className="compare-float-chips" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
         <ArrowLeftRight size={16} color="var(--accent)" />
         <span className="font-mono" style={{ fontSize: '0.78rem', fontWeight: 600 }}>
           {compareIds.length}/3
         </span>
       </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+      <div className="compare-float-chips" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
         {compareIds.map((id) => {
           const bike = getProductById(id);
           if (!bike) return null;
@@ -37,7 +37,7 @@ export default function CompareFloatBar() {
                 fontSize: '0.76rem',
               }}
             >
-              <span style={{ maxWidth: '100px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+              <span className="compare-chip-name">
                 {bike.name}
               </span>
               <button
@@ -51,7 +51,7 @@ export default function CompareFloatBar() {
           );
         })}
       </div>
-      <Link to="/compare" className="btn btn-primary btn-sm" style={{ borderRadius: '999px' }}>
+      <Link to="/compare" className="btn btn-primary btn-sm compare-float-cta" style={{ borderRadius: '999px' }}>
         Compare
       </Link>
     </div>
